@@ -74,12 +74,59 @@
             color: #a0a08c;
             font-size: 13px;
         }
+/* Efek bunga berjatuhan */
+body {
+    overflow-x: hidden;
+    position: relative;
+}
 
+.flower {
+    position: fixed;
+    top: -30px;
+    color: #f4a7bd;
+    font-size: 20px;
+    pointer-events: none;
+    z-index: 0;
+    animation: falling linear infinite;
+    opacity: 0.8;
+}
+
+@keyframes falling {
+    0% {
+        transform: translateY(-10vh) rotate(0deg);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 0.8;
+    }
+
+    85% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.container {
+    position: relative;
+    z-index: 1;
+        }
     </style>
 </head>
 
 <body>
-
+<div class="flower" style="left: 5%; animation-duration: 12s;">🌸</div>
+<div class="flower" style="left: 15%; animation-duration: 16s; animation-delay: 2s;">🌷</div>
+<div class="flower" style="left: 28%; animation-duration: 14s; animation-delay: 4s;">🌸</div>
+<div class="flower" style="left: 42%; animation-duration: 18s; animation-delay: 1s;">🌼</div>
+<div class="flower" style="left: 55%; animation-duration: 13s; animation-delay: 5s;">🌸</div>
+<div class="flower" style="left: 68%; animation-duration: 17s; animation-delay: 3s;">🌷</div>
+<div class="flower" style="left: 80%; animation-duration: 15s; animation-delay: 6s;">🌸</div>
+<div class="flower" style="left: 93%; animation-duration: 19s; animation-delay: 2s;">🌼</div>
     <div class="container">
 
         <h1>Welcome to My Portfolio 🌸</h1>
